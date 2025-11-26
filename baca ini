@@ -1,0 +1,79 @@
+kalo ngoni so buka ini file berarti sudah to ngni so ekstrak tu zip.
+
+naah jadi to the point jo, ngni pe projek ini ada pake framework MVC yang qt d bekeng dpe nama layvx
+
+ngoni kase menyalah tu XAMPP tu APACHE dengan MYSQL.
+
+kalo mo kse jalang ini pertama ngni buka file .env yang di atas ini file
+
+kelar so buka tu .env ngoni ator tu: 
+
+- DB_DATABASE=weblms ->  [qt kase saran nd usah ubah tu ini weblms]
+- DB_USERNAME=root   ->  [ini menyesuaikan deng ngoni pe username phpmyadmin di xampp]
+- DB_PASSWORD=       ->  [kong ini menyesuaikan deng ngni pe password di phpmyadmin di xampp, kalo ngni blm stell
+                          ndpp noo nd usah isi tu passowrd kse biar jo kosong].
+
+kelar ngoni so ator tu .env kong buka terminal cmd [inga yang cmd bukang powershell] naah kelar so di cmd ngoni kase maso perintah ini:
+
+                        .\layvx migrasi
+
+kong enter.
+
+pas enter dia mo timbul bagini:
+
+----
+Database 'weblms' not found. Creating database...
+Database 'weblms' created successfully.
+Migrating: 2025_11_20_072942_create_users_table.php
+Autoloader trying to load: App\Core\Column from C:\laragon\www\layvx [LMS]\app\Core/../Core/Column.php
+Autoloader SUCCESS: Loaded App\Core\Column
+Migrated:  2025_11_20_072942_create_users_table.php
+Migrating: 2025_11_20_073022_create_courses_table.php
+Migrated:  2025_11_20_073022_create_courses_table.php
+Migrating: 2025_11_20_073105_create_assignments_table.php
+Migrated:  2025_11_20_073105_create_assignments_table.php
+Migrating: 2025_11_20_073141_create_attendance_table.php
+Migrated:  2025_11_20_073141_create_attendance_table.php
+Migrating: 2025_11_20_073222_create_enrollments_table.php
+Migrated:  2025_11_20_073222_create_enrollments_table.php
+Migrating: 2025_11_20_073302_create_submissions_table.php
+Migrated:  2025_11_20_073302_create_submissions_table.php
+Migrating: 2025_11_23_143401_create_henoktabel_table.php
+Migrated:  2025_11_23_143401_create_henoktabel_table.php
+Migration completed.
+----
+
+naah kalo so bagini ini tandanya so ta bekeng databases dengan tabel otomatis di ngoni pe phpmyadmin jadi ngoni so nd perlu mo import eksport.. so langsung ta bekeng otomatis di databases.
+
+
+kelar so bagini sekarang ngoni kase jalang perintah:
+
+
+                                                        .\layvx serve
+
+kong enter
+
+
+pas ngoni so enter dia mo muncul bagini:
+
+
+----
+Starting LayVX (By Henoch A Saerang) development server...
+Server running on: http://127.0.0.1:8000
+Press Ctrl+C to stop the server.
+----
+
+
+naah kalo so bagini ngoni copas tu http://127.0.0.1:8000 kong kse jalan di browser.
+
+boleh juga ngni ctrl+ tekan tu itu http://127.0.0.1:8000 supaya langsung ta pigi di browser.
+
+naaah kelar so maso di browser muncul lahh halaman login.. 
+
+ngoni bekeng akun joo noo di situ... akun mahasiswa ato dosen kong coba maso..
+
+
+kong sudahh selesaii so jadii yaayy!!
+
+
+        
